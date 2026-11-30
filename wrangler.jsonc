@@ -1,0 +1,6 @@
+{
+  // https://developers.cloudflare.com/workers/configuration/
+  "name": "henrychen",
+  "workers_dev": false,
+  "compatibility_date": "2026-11-30"
+}
